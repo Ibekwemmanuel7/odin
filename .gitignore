@@ -13,3 +13,11 @@ models/checkpoints/
 .vscode/
 
 .env
+# OSMnx cache
+notebooks/cache/
+
+# Raw geospatial data
+data/raw/
+
+# Temporary files
+*.tmp
