@@ -21,3 +21,6 @@ data/raw/
 
 # Temporary files
 *.tmp
+data/raw/
+data/processed/
+notebooks/cache/
